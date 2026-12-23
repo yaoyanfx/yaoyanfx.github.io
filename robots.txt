@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://yaoyanfx.github.io/sitemap.xml
